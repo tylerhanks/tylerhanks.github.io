@@ -1,142 +1,91 @@
 <!doctype html>
-<html lang="en" data-theme="Tyler">
+<html lang="en">
 
 <head>
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<script src="https://unpkg.com/htmx.org@1.9.10"></script>
-	<link href="/static/styles.css" rel="stylesheet">
-	<title>Welcome to Tyland</title>
+	<title>Tyler Hanks</title>
+
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&family=VT323&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="static/styles.css">
 </head>
 
-<body class="bg-base-300">
-	<div hx-boost="true" class="navbar bg-base-200 shadow-sm pl-10 pr-10 sticky top-0">
-		<div class="navbar-start">
-			<div class="dropdown">
-				<div tabindex="0" role="button" class="btn btn-ghost lg:hidden"><svg xmlns="http://www.w3.org/2000/svg"
-						class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-						<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-							d="M4 6h16M4 12h8m-8 6h16"></path>
-					</svg></div>
-				<ul tabindex="0" class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
-					<li><a href="/about">About</a></li>
-					<li><a href="/projects">Projects</a></li>
-					<li><a href="/cv">CV</a></li>
-				</ul>
-			</div><!--<div tabindex="0" role="button" class="btn btn-ghost btn-circle avatar">
-				<div class="w-10 rounded-full ring-primary ring-offset-base-100 ring ring-offset-2">
-					<img
-						alt="Tailwind CSS Navbar component"
-						src="./static/drumming_profile.JPG"
-					/>
-				</div>
-			</div>--><a href="/" class="btn btn-ghost text-xl">Tyler Hanks</a>
-		</div>
-		<div class="navbar-center hidden lg:flex">
-			<ul class="menu menu-horizontal px-1">
-				<li><a href="/about">About</a></li>
-				<li><a href="/projects">Projects</a></li>
-				<li><a href="/cv">CV</a></li>
+<body>
+	<header class="site-header">
+		<nav class="container nav">
+			<a class="nav-brand" href="/">Tyler Hanks</a>
+			<ul class="nav-links">
+				<li><a href="#about">About</a></li>
+				<li><a href="#publications">Publications</a></li>
+				<li><a href="#projects">Projects</a></li>
+				<li><a href="#cv">CV</a></li>
 			</ul>
-		</div>
-		<div class="navbar-end">
-			<div tabindex="0" role="button" class="btn btn-ghost btn-circle avatar">
-				<div class="w-10 rounded-full ring-primary ring-offset-base-100 ring ring-offset-2"><a href="/"><img
-							alt="Tailwind CSS Navbar component" src="./static/drumming_profile.JPG"></a></div>
-			</div>
-		</div>
-	</div>
-	<div class="hero bg-base-300 min-h-screen">
-		<div class="hero-content flex-col items-center lg:flex-row">
-			<div class="ring-primary ring-offset-base-100 rounded-lg ring-4"><img src="./static/drumming_profile.JPG"
-					class="max-w-sm rounded-lg shadow-2xl size-60 lg:size-80"></div>
-			<div class="p-4">
-				<h1 class="lg:text-4xl text-3xl font-bold text-center lg:text-left">Developing Compositional Approaches
-					to Optimization, Machine Learning, and Control Theory</h1>
-				<p class="prose pt-6 font-semibold">Email address: <a href="mailto:t.hanks@ufl.edu">t.hanks@ufl.edu</a>
-				</p>
-				<p class="prose font-semibold">Office: MAE 206</p>
-				<p class="py-6 text-justify">My name is Tyler Hanks, and I am a computer science Ph.D. candidate
-					at the University of Florida. I work as a graduate research assistant, supported by a Graduate Research
-					Fellowship from the National Science Foundation, in the GATAS Lab led by Professor
-					James Fairbanks. My research goal is to make it easier for engineers to specify and solve complex
-					optimization, learning, and control problems and develop end-to-end distributed learning and control
-					pipelines. To achieve this goal, my research primarily focuses on applying category theory and sheaf
-					theory to develop novel frameworks and algorithms for distributed optimization, machine learning,
-					and optimal control. Check out my research projects!</p>
-				<div class="px-4 py-2 flex justify-between">
-					<p class="text-center lg:text-left"><button class="btn btn-primary"
-							onclick="document.getElementById('target-section').scrollIntoView({behavior: 'smooth'})">Projects</button>
-					</p><a class="w-8" href="https://github.com/tylerhanks" target="_blank"
-						rel="noopener noreferrer"><img src="./static/github-mark-white.png"></a> <a class="w-8"
-						href="https://www.linkedin.com/in/tyler-hanks-b14026125/" target="_blank"
-						rel="noopener noreferrer"><img src="./static/In-White-72.png"></a> <a class="w-8"
-						href="https://www.instagram.com/tie_tyler_/" target="_blank" rel="noopener noreferrer"><img
-							src="./static/Instagram_Glyph_White.png"></a>
-				</div>
-			</div>
-		</div>
-	</div><!-- Add this target section -->
-	<div id="target-section" class="divider"></div>
-	<div class="text-center lg:text-4xl text-3xl pt-10">My Research Projects</div>
-	<div hx-boost="true"
-		class="min-h-screen bg-base-300 flex lg:flex-row flex-col py-8 flex-wrap gap-4 justify-center items-center">
-		<div class="items-center">
-			<div class="px-8 pb-8">
-				<div class="card bg-base-100 w-80 h-100 shadow-sm">
-					<figure class="bg-white p-6"><img class="object-fill w-90 h-35" src="./static/big_picture.png"
-							alt="Shoes"></figure>
-					<div class="card-body">
-						<h2 class="card-title text-center">Compositional Semantics of Distributed Optimization</h2>
-						<p class="text-justify">Formalizing how optimization problems compose and
-							solution algorithms to exploit compositional structure.</p>
-						<div class="card-actions justify-center"><button class="btn btn-primary"><a
-									href="/compositional-optimization">More Info</a></button></div>
+		</nav>
+	</header>
+
+	<main class="container">
+		<section id="about">
+			<h1>Hello!</h1>
+			<p>You found my website 🎉</p>
+			<h4>Currently:</h4>
+			<p>I am an Assistant Professor of Computer Science at the Florida Institute of Technology.</p>
+			<h4>Previously:</h4>
+			<p>I was a graduate research assistant in the GATAS Lab at University of Florida.</p>
+			<p>I spent three summers as an AFRL Scholar at the Information Directorate in Rome, New York.</p>
+		</section>
+
+		<section id="publications">
+			<h2>Recent Papers</h2>
+			<ul class="pub-list">
+				<!-- Copy one <li class="pub"> block per paper, newest first -->
+				<li class="pub">
+					<span class="pub-year">2026</span>
+					<div class="pub-body">
+						<a class="pub-title" href="#">Heterogeneous Multi-Agent Multi-Target Tracking using Cellular Sheaves</a>
+						<p class="pub-authors"><span class="me">Tyler Hanks</span>, Cristian Nino, Joana Bou Barcelo, Austin Copeland, Warren Dixon, James Fairbanks</p>
+						<p class="pub-venue">2026 European Control Conference</p>
+						<ul class="pub-links">
+							<li><a href="#">arXiv</a></li>
+							<li><a href="#">PDF</a></li>
+							<li><a href="#">Code</a></li>
+						</ul>
 					</div>
-				</div>
-			</div>
-			<div class="px-8 pb-8">
-				<div class="card bg-base-100 w-80 h-100 shadow-sm">
-					<figure class="bg-white p-6"><img class="object-fill w-90 h-35" src="./static/colored_graph.png"
-							alt="Shoes"></figure>
-					<div class="card-body">
-						<h2 class="card-title text-center">Distributed Optimization on Cellular Sheaves</h2>
-						<p class="text-justify">Developing algorithms and applications for homological programming.</p>
-						<div class="card-actions justify-center"><button class="btn btn-primary"><a
-									href="/sheaf-optimization">More Info</a></button></div>
+				</li>
+				<li class="pub">
+					<span class="pub-year">2026</span>
+					<div class="pub-body">
+						<a class="pub-title" href="#">Asynchronous Nonlinear Sheaf Diffusion for Multi-Agent Coordination</a>
+						<p class="pub-authors">Yichen Zhao, <span class="me">Tyler Hanks</span>, Hans Riess, Samuel Cohen, Matthew Hale, James Fairbanks</p>
+						<p class="pub-venue">2026 American Control Conference</p>
+						<ul class="pub-links">
+							<li><a href="#">arXiv</a></li>
+						</ul>
 					</div>
-				</div>
-			</div>
+				</li>
+				<li class="pub">
+					<span class="pub-year">2025</span>
+					<div class="pub-body">
+						<a class="pub-title" href="#">Distributed Multi-Agent Coordination over Cellular Sheaves</a>
+						<p class="pub-authors"><span class="me">Tyler Hanks</span>, Hans Riess, Samuel Cohen, Trevor Gross, Matthew Hale, James Fairbanks</p>
+						<p class="pub-venue">2025 Conference on Decision and Control</p>
+						<ul class="pub-links">
+							<li><a href="#">arXiv</a></li>
+							<li><a href="#">PDF</a></li>
+							<li><a href="#">Code</a></li>
+						</ul>
+					</div>
+				</li>
+			</ul>
+		</section>
+	</main>
+
+	<footer class="site-footer">
+		<div class="container">
+			<p>&copy; 2026 Tyler Hanks</p>
 		</div>
-		<div class="items-center">
-			<div class="px-8 pb-8">
-				<div class="card bg-base-100 w-80 h-100 shadow-sm">
-					<figure class="bg-white p-6"><img class="object-fill w-90 h-35" src="./static/control.jpg"
-							alt="Shoes"></figure>
-					<div class="card-body">
-						<h2 class="card-title text-center">Compositional Frameworks for Control Systems</h2>
-						<p class="text-justify">Building complex control problems from simpler
-							pieces and optimal control of coupled systems.</p>
-						<div class="card-actions justify-center"><button class="btn btn-primary"><a
-									href="/compositional-control">More Info</a></button></div>
-					</div>
-				</div>
-			</div>
-			<div class="px-8 pb-8">
-				<div class="card bg-base-100 w-80 h-100 shadow-sm">
-					<figure class="bg-white p-6"><img class="object-fill w-90 h-35" src="./static/exploration.jpg"
-							alt="Shoes"></figure>
-					<div class="card-body">
-						<h2 class="card-title text-center">Model Exploration and Rewriting</h2>
-						<p class="text-justify">Exploration and rewriting algorithms for general classes
-							of models including neural networks, relational databases, and ODE systems.</p>
-						<div class="card-actions justify-center"><button class="btn btn-primary"><a
-									href="/modeling">More Info</a></button></div>
-					</div>
-				</div>
-			</div>
-		</div>
-	</div>
+	</footer>
 </body>
 
 </html>
