@@ -147,7 +147,8 @@ main {
 }
 
 .pub-authors .me {
-	/* TODO(human) */
+	/*color: #4405e4;*/
+	color: #13aded;
 }
 
 .pub-links {
